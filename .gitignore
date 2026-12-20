@@ -1,0 +1,7 @@
+raw_pages/
+colored_pages/
+recolored_pages/
+manga-colorization-v2/
+sample_data/
+*.zip
+*.pdf
